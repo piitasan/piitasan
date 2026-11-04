@@ -25,7 +25,7 @@
 
 - 🕹️ **Game Engines:** Unity Engine (C#) and MonoGame (C#)
 - 🧩 **2D Game Development:** Level design, rapid prototyping, and side-scroller mechanics using GDevelop
-- 🎨 **3D Modeling & Art:** 3D asset creation, low-poly environment modeling, and texturing using Autodesk Maya
+- 🎨 **3D Modeling & Art:** 3D asset creation, low-poly environment modeling, and texturing using Autodesk Maya and Adobe Substance Painter
 
 ### 🌐 Full-Stack Web Development
 
