@@ -118,6 +118,14 @@ A web-based student election platform designed to support digital ballot managem
 
 <!--START_SECTION:waka-->
 
+```txt
+TypeScript    4 hrs 9 mins          ████████████░░░░░░░░░░░░░   48.57 %
+CSS           1 hr 51 mins          █████▒░░░░░░░░░░░░░░░░░░░   21.62 %
+Bash          1 hr 33 mins          ████▓░░░░░░░░░░░░░░░░░░░░   18.23 %
+Git Config    15 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.99 %
+Prisma        9 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.77 %
+```
+
 <!--END_SECTION:waka-->
 
 ## Language Distribution
