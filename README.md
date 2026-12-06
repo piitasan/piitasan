@@ -128,10 +128,6 @@ Prisma        9 mins                ▒░░░░░░░░░░░░░�
 
 <!--END_SECTION:waka-->
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=piitasan&theme=tokyonight&layout=compact&hide_border=true" alt="WakaTime Coding Activity" />
-</p>
-
 ---
 
 <p align="center">
