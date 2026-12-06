@@ -1,159 +1,111 @@
-# 👋 Hello! I'm Piitasan
+# Hi, I'm Piitasan
 
-<p align="center">
-  🎮 <b>Full-Stack Web Developer & Animation/Game Development Student</b> 🕹️
-</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=BB9AF7&center=true&vCenter=true&width=600&lines=Aspiring+Game+Developer;Unity+%26+C%23+Programmer;Full-Stack+Web+Developer;Building+interactive+experiences](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&pause=1200\&color=BB9AF7\&center=true\&vCenter=true\&width=600\&lines=Aspiring+Game+Developer;Unity+%26+C%23+Programmer;Full-Stack+Web+Developer;Building+interactive+experiences)" alt="Introduction" /> \</p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=70A5FD&center=true&vCenter=true&width=500&lines=Full-Stack+Web+Developer;Game+Developer;Unity+%26+C%23+Programmer;Animation+%26+Game+Development+Student" alt="Typing SVG" />
-</p>
+\<p align="center">   \<strong>Game Development · Software Development · Web Technologies\</strong> \</p>
 
----
+I'm a fourth-year Information Technology student at FEU Institute of Technology, specializing in Animation and Game Development.
 
-## 🎓 Education
-
-- 🏫 **Bachelor of Science in Information Technology**
-  - **Institution:** FEU Institute of Technology — Manila, Philippines
-  - **Specialization:** Animation & Game Development
-  - **Expected Graduation:** 2027
+My primary interest is game programming, particularly developing interactive experiences with Unity and C#. I also enjoy building full-stack web applications, exploring different technologies, and turning ideas into functional projects.
 
 ---
 
-## 🧠 Technical Background
+## About Me
 
-### 🎮 Game Design & Programming
+- Currently pursuing a BS in Information Technology, graduating in 2027.
+- Focused on game programming and interactive application development.
+- Experienced in developing 2D and 3D games using Unity and C#.
+- Experienced in building full-stack web applications using PHP and modern web technologies.
+- Interested in software engineering, game testing, and quality assurance.
 
-- 🕹️ **Game Engines:** Unity Engine (C#) and MonoGame (C#)
-- 🧩 **2D Game Development:** Level design, rapid prototyping, and side-scroller mechanics using GDevelop
-- 🎨 **3D Modeling & Art:** 3D asset creation, low-poly environment modeling, and texturing using Autodesk Maya and Adobe Substance Painter
+## Technical Skills
 
-### 🌐 Full-Stack Web Development
+**Programming Languages**
 
-- 💡 **Front-End:** Responsive web development using HTML5, CSS3, JavaScript, TypeScript, and Bootstrap
-- 🔧 **Back-End:** Web application development using Laravel, CodeIgniter 4, Node.js, and PHP
-- 🛡️ **Security & Network Monitoring:** Threat monitoring, log analysis, and network diagnostics using Security Onion and the ELK Stack
+C# · C++ · Java · Python · PHP · JavaScript · TypeScript · SQL
 
----
+**Game Development**
 
-## 🛠️ Languages & Tools
+Unity · MonoGame · GDevelop · Game Mechanics · 2D and 3D Development
 
-### 🧑‍💻 Programming Languages & Markup
+**Web Development**
 
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+React · Next.js · Node.js · Laravel · CodeIgniter 4 · Tailwind CSS · Bootstrap · HTML5 · CSS3
 
-### 🧰 Frameworks, Libraries & Game Engines
+**Databases and Infrastructure**
 
-![Unity](https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white)
-![MonoGame](https://img.shields.io/badge/MonoGame-FF6600?style=for-the-badge&logo=monogame&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+MySQL · PostgreSQL · Supabase · Prisma ORM · Nginx · Vercel
 
-### 🗄️ Databases & Infrastructure
+**3D Art and Design**
 
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+Autodesk Maya · Adobe Substance 3D Painter · 3D Modeling · Texturing
 
-### 🧠 AI-Assisted Development
+**Development Tools**
 
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
-![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
+Git · GitHub · Visual Studio · Visual Studio Code · Unity Editor
 
 ---
 
-## 📁 Featured Projects
+## Featured Projects
 
-### 📱 100 Days in Metro Manila — Mobile Capstone Project
+### 100 Days in Metro Manila
 
-An educational 3D action-adventure RPG developed for Android. The game follows **Eba**, a banished deity given 100 days to restore a polluted metropolitan environment through exploration and environmental challenges.
+**3D Mobile Action-Adventure RPG | Unity · C#**
 
-- 🧱 **Tech Stack:** Unity, C#, Android
-- 👤 **Role:** Lead Game Developer
-- 🔑 **Key Features:**
-  - Developed consequence-based branching choices that dynamically affect the game's environmental states.
-  - Implemented a 100-day resource countdown system integrated with day-and-night environment mechanics.
+A narrative-driven mobile game set in a polluted, post-apocalyptic Metro Manila. Players explore different districts, complete quests, solve environmental challenges, and confront the consequences of pollution.
 
-### 🌐 100 Days in Metro Manila — Promotional CMS
+### ForestBorne
 
-A promotional website and content management system supporting the capstone game through content management, asset distribution, and analytics.
+**2D and 3D Game Development | Unity · C#**
 
-- 🧱 **Tech Stack:** PHP, CodeIgniter 4, MySQL, JavaScript, Bootstrap
-- 👤 **Role:** Full-Stack Developer
-- 🔑 **Key Features:**
-  - Developed administrator dashboard functionality for managing website content.
-  - Created responsive interface components for displaying environmental metrics, including air quality, water purity, and land health.
+A series of forest-themed action-adventure platformers exploring different gameplay mechanics, including exploration, hack-and-slash combat, enemy encounters, collectibles, and level progression.
 
-### 🛒 Byte-Sized Bakes — 3D E-Commerce Asset Store
+### Byte-Sized Bakes
 
-An e-commerce platform offering game-ready 3D modeling assets for digital creators.
+**3D Asset E-Commerce Platform | PHP · CodeIgniter 4 · MySQL**
 
-- 🧱 **Tech Stack:** Node.js, PHP, CodeIgniter 4, MySQL, PayMongo API
-- 👤 **Role:** Full-Stack Developer
-- 🔑 **Key Features:**
-  - Integrated the PayMongo API into the checkout process for payment handling.
-  - Implemented transaction validation to verify successful payments before allowing asset downloads.
+A full-stack e-commerce platform for digital 3D pastry assets, featuring product browsing, shopping carts, wishlists, checkout, digital downloads, and an administrative dashboard. Includes PayMongo API integration for payment simulation.
 
-### 🎮 ForestBorne III: Echoes of the Verdant Tether
+### 100 Days in Metro Manila – Promotional Website
 
-A cooperative multiplayer 2D pixel-art action-adventure game focused on teamwork and ecosystem survival.
+**Full-Stack Web Development | PHP · CodeIgniter 4 · MySQL**
 
-- 🧱 **Tech Stack:** Unity, C#, Networking APIs, Git
-- 👤 **Role:** Lead Game Programmer
-- 🔑 **Key Features:**
-  - Developed the **Shared Forest Energy Tether System**, tracking player positions and dynamically adjusting energy drain based on the distance between players.
+A promotional website for the mobile game, featuring game information, character and environment collections, environmental trivia, user authentication, and an administrative content management system.
 
-### 🗳️ UniVote — Digital Ballot Management System
+### Piitasan – Personal Portfolio
 
-A secure and responsive web-based voting platform designed to streamline student organization electoral processes.
+**Full-Stack Web Development | Next.js · TypeScript · PostgreSQL · Prisma**
 
-- 🧱 **Tech Stack:** PHP, MySQL, JavaScript, Bootstrap, HTML5, CSS3
-- 👤 **Role:** Lead Full-Stack Developer
-- 🔑 **Key Features:**
-  - Developed voting management functionality for verified administrators.
-  - Implemented dynamic vote result displays for monitoring election outcomes.
+A personal portfolio website showcasing my projects, technical skills, certifications, and development experience. Includes a private administrative dashboard for managing portfolio content.
+
+### UniVote
+
+**Web-Based Voting System | PHP · MySQL · JavaScript**
+
+A web-based student election platform designed to support digital ballot management and streamline electoral processes.
 
 ---
 
-## 📊 GitHub Analytics
+## GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=piitasan&show_icons=true&theme=tokyonight&hide_title=false&hide_border=true" height="165" alt="GitHub Statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=piitasan&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most Used Languages" />
-</p>
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=piitasan&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=piitasan\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" alt="GitHub Statistics" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=piitasan&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=piitasan\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" alt="Most Used Languages" /> \</p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=piitasan&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
-</p>
+\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=piitasan&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=piitasan\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
 
 ---
 
-## 🕒 WakaTime Coding Activity
+## Coding Activity
 
-<!--START_SECTION:waka-->
-<!--END_SECTION:waka-->
+\<!--START_SECTION\:waka-->
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=piitasan&theme=tokyonight&layout=compact&hide_border=true" alt="WakaTime Coding Activity" />
-</p>
+\<!--END_SECTION\:waka-->
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/wakatime?username=piitasan&theme=tokyonight&layout=compact&hide_border=true](https://github-readme-stats.vercel.app/api/wakatime?username=piitasan\&theme=tokyonight\&layout=compact\&hide_border=true)" alt="WakaTime Coding Activity" />
+\</p>
 
 ---
 
-## 👀 Profile Visitors
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=piitasan&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-</p>
+\<p align="center">
+&#x20; \<sub>Always learning, building, and improving.\</sub>
+\</p>
