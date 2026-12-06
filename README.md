@@ -156,3 +156,7 @@ I'm always interested in learning, collaborating, and working on projects that h
 <p align="center">
   <sub>Always learning, building, and improving.</sub>
 </p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=piitasan&label=Profile%20Views&color=bb9af7&style=flat" alt="Profile Views" />
+</p>
