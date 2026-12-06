@@ -122,7 +122,9 @@ A web-based student election platform designed to support digital ballot managem
 
 ## Language Distribution
 
+<!-- WAKAWAKA_START -->
 <!-- WAKAWAKA_CONFIG__ST=0&CT=4&DT=0&R=0 -->
+<!-- WAKAWAKA_END -->
 
 <p align="center">
   <sub>Always learning, building, and improving.</sub>
