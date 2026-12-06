@@ -143,7 +143,7 @@ JSON          6 mins                ▒░░░░░░░░░░░░░�
 <p align="center">
 <!-- WAKAWAKA_START -->
 <!-- WAKAWAKA_CONFIG__ST=0&CT=2&DT=0&R=0 -->
-<img src="./img/img_languages_2_0_0.svg" alt="WakaTime Language Distribution" width="650" />
+<img src="./img/img_languages_2_0_0.svg" alt="WakaTime chart" />
 <!-- WAKAWAKA_END -->
 </p>
 
