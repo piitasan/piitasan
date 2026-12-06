@@ -120,12 +120,9 @@ A web-based student election platform designed to support digital ballot managem
 **WakaTime · Last 7 Days**
 
 <!--START_SECTION:waka-->
-
 <!--END_SECTION:waka-->
 
 ### Language Distribution
-
-**WakaTime · Last 7 Days**
 
 <!-- WAKAWAKA_START -->
 <!-- WAKAWAKA_CONFIG__ST=0&CT=4&DT=0&R=0 -->
