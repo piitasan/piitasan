@@ -1,8 +1,12 @@
-# Hi, I'm Piitasan
+# Piitasan
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=BB9AF7&center=true&vCenter=true&width=600&lines=Aspiring+Game+Developer;Unity+%26+C%23+Programmer;Full-Stack+Web+Developer;Building+interactive+experiences](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&pause=1200\&color=BB9AF7\&center=true\&vCenter=true\&width=600\&lines=Aspiring+Game+Developer;Unity+%26+C%23+Programmer;Full-Stack+Web+Developer;Building+interactive+experiences)" alt="Introduction" /> \</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=BB9AF7&center=true&vCenter=true&width=600&lines=Aspiring+Game+Developer;Unity+%26+C%23+Programmer;Full-Stack+Web+Developer;Building+interactive+experiences" alt="Introduction" />
+</p>
 
-\<p align="center">   \<strong>Game Development · Software Development · Web Technologies\</strong> \</p>
+<p align="center">
+  <strong>Game Development · Software Development · Web Technologies</strong>
+</p>
 
 I'm a fourth-year Information Technology student at FEU Institute of Technology, specializing in Animation and Game Development.
 
@@ -88,24 +92,28 @@ A web-based student election platform designed to support digital ballot managem
 
 ## GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=piitasan&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=piitasan\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" alt="GitHub Statistics" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=piitasan&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=piitasan\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" alt="Most Used Languages" /> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=piitasan&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=piitasan&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most Used Languages" />
+</p>
 
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=piitasan&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=piitasan\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=piitasan&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
 
 ---
 
 ## Coding Activity
 
-\<!--START_SECTION\:waka-->
+<!--START_SECTION:waka-->
+<!--END_SECTION:waka-->
 
-\<!--END_SECTION\:waka-->
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/wakatime?username=piitasan&theme=tokyonight&layout=compact&hide_border=true](https://github-readme-stats.vercel.app/api/wakatime?username=piitasan\&theme=tokyonight\&layout=compact\&hide_border=true)" alt="WakaTime Coding Activity" />
-\</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=piitasan&theme=tokyonight&layout=compact&hide_border=true" alt="WakaTime Coding Activity" />
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<sub>Always learning, building, and improving.\</sub>
-\</p>
+<p align="center">
+  <sub>Always learning, building, and improving.</sub>
+</p>
