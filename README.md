@@ -124,6 +124,7 @@ A web-based student election platform designed to support digital ballot managem
 
 <!-- WAKAWAKA_START -->
 <!-- WAKAWAKA_CONFIG__ST=0&CT=4&DT=0&R=0 -->
+<img src="./img/img_languages_4_0_0.svg" alt="WakaTime chart" />
 <!-- WAKAWAKA_END -->
 
 <p align="center">
