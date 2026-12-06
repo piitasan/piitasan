@@ -1,0 +1,28 @@
+
+name: WakaTime Language Distribution
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 0 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  update-wakawaka:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate WakaTime Pie Chart
+        uses: aayush-goyal/wakawaka-action@v1.2.4
+        with:
+          COMMIT_EMAIL: "YOUR_GITHUB_EMAIL"
+          GH_ACTOR: ${{ github.actor }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_WORKSPACE: ${{ github.workspace }}
+          WAKA_AUTH_TOKEN: ${{ secrets.WAKATIME_API_KEY }}
+          WAKA_USERNAME: "piitasan"
