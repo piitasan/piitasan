@@ -1,26 +1,33 @@
 # Piitasan
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=BB9AF7&center=true&vCenter=true&width=600&lines=Aspiring+Game+Developer;Unity+%26+C%23+Programmer;Full-Stack+Web+Developer;Building+interactive+experiences" alt="Introduction" />
-</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=BB9AF7&center=true&vCenter=true&width=600&lines=Aspiring+Game+Developer;Unity+%26+C%23+Programmer;Full-Stack+Web+Developer;Building+interactive+experiences](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&pause=1200\&color=BB9AF7\&center=true\&vCenter=true\&width=600\&lines=Aspiring+Game+Developer;Unity+%26+C%23+Programmer;Full-Stack+Web+Developer;Building+interactive+experiences)" alt="Introduction" /> \</p>
 
-<p align="center">
-  <strong>Game Development · Software Development · Web Technologies</strong>
-</p>
+\<p align="center">   \<strong>Game Development · Software Development · Web Technologies\</strong> \</p>
 
-I'm a fourth-year Information Technology student at FEU Institute of Technology, specializing in Animation and Game Development.
+\<p align="center">
+&#x20; Fourth-year BS Information Technology student at FEU Institute of Technology, specializing in Animation and Game Development.
+\</p>
 
-My primary interest is game programming, particularly developing interactive experiences with Unity and C#. I also enjoy building full-stack web applications, exploring different technologies, and turning ideas into functional projects.
+\<p align="center">
+&#x20; \<a href="#about-me">About\</a> ·
+&#x20; \<a href="#technical-skills">Skills\</a> ·
+&#x20; \<a href="#featured-projects">Projects\</a> ·
+&#x20; \<a href="#github-activity">GitHub Activity\</a>
+\</p>
 
 ---
 
 ## About Me
 
-- Currently pursuing a BS in Information Technology, graduating in 2027.
-- Focused on game programming and interactive application development.
-- Experienced in developing 2D and 3D games using Unity and C#.
-- Experienced in building full-stack web applications using PHP and modern web technologies.
+I'm an aspiring game developer with a primary interest in game programming, particularly creating interactive experiences using Unity and C#. I also enjoy building full-stack web applications and exploring technologies that turn ideas into functional software.
+
+- Pursuing a BS in Information Technology at FEU Institute of Technology.
+- Specializing in Animation and Game Development, graduating in 2027.
+- Developing 2D and 3D games using Unity and C#.
+- Building full-stack web applications using PHP and modern web technologies.
 - Interested in software engineering, game testing, and quality assurance.
+
+---
 
 ## Technical Skills
 
@@ -90,51 +97,39 @@ A web-based student election platform designed to support digital ballot managem
 
 ---
 
-## GitHub Statistics
+## GitHub Activity
 
-<p align="center">
-  <img
-    src="https://github-stats-extended.vercel.app/api?username=piitasan&show_icons=true&theme=tokyonight&hide_border=true"
-    height="165"
-    alt="GitHub Statistics"
-  />
-  <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=piitasan&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"
-    height="165"
-    alt="Most Used Languages"
-  />
-</p>
+### GitHub Statistics
 
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com/?user=piitasan&theme=tokyonight&hide_border=true"
-    alt="GitHub Contribution Streak"
-  />
-</p>
+\<p align="center">   \<img src="[https://github-stats-extended.vercel.app/api?username=piitasan&show_icons=true&theme=tokyonight&hide_border=true](https://github-stats-extended.vercel.app/api?username=piitasan\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" alt="GitHub Statistics" />   \<img src="[https://github-stats-extended.vercel.app/api/top-langs/?username=piitasan&layout=compact&langs_count=8&theme=tokyonight&hide_border=true](https://github-stats-extended.vercel.app/api/top-langs/?username=piitasan\&layout=compact\&langs_count=8\&theme=tokyonight\&hide_border=true)" height="165" alt="Most Used Languages" /> \</p>
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com/?user=piitasan&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com/?user=piitasan\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
+
+### Coding Activity
+
+**WakaTime · Last 7 Days**
+
+\<!--START_SECTION\:waka-->
+
+\<!--END_SECTION\:waka-->
+
+### Language Distribution
+
+**WakaTime · Last 7 Days**
+
+\<!-- WAKAWAKA_START -->
+
+\<!-- WAKAWAKA_CONFIG__ST=0&CT=4&DT=0&R=0 -->
+
+\<img src="./img/img_languages_4_0_0.svg" alt="WakaTime Language Distribution" />
+\<!-- WAKAWAKA_END -->
 
 ---
 
-## Coding Activity
+## Connect
 
-<!--START_SECTION:waka-->
+I'm always interested in learning, collaborating, and working on projects that help me grow as a developer.
 
-```txt
-TypeScript    4 hrs 9 mins          ████████████░░░░░░░░░░░░░   48.57 %
-CSS           1 hr 51 mins          █████▒░░░░░░░░░░░░░░░░░░░   21.62 %
-Bash          1 hr 33 mins          ████▓░░░░░░░░░░░░░░░░░░░░   18.23 %
-Git Config    15 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.99 %
-Prisma        9 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.77 %
-```
-
-<!--END_SECTION:waka-->
-
-## Language Distribution
-
-<!-- WAKAWAKA_START -->
-<!-- WAKAWAKA_CONFIG__ST=0&CT=4&DT=0&R=0 -->
-<img src="./img/img_languages_4_0_0.svg" alt="WakaTime chart" />
-<!-- WAKAWAKA_END -->
-
-<p align="center">
-  <sub>Always learning, building, and improving.</sub>
-</p>
+\<p align="center">
+&#x20; \<sub>Always learning, building, and improving.\</sub>
+\</p>
