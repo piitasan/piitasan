@@ -120,6 +120,22 @@ A web-based student election platform designed to support digital ballot managem
 **WakaTime · Last 7 Days**
 
 <!--START_SECTION:waka-->
+
+```txt
+From: 28 November 2026 - To: 05 December 2026
+
+Total Time: 8 hrs 27 mins
+
+TypeScript    4 hrs 9 mins          ████████████░░░░░░░░░░░░░   48.57 %
+CSS           1 hr 51 mins          █████▒░░░░░░░░░░░░░░░░░░░   21.62 %
+Bash          1 hr 33 mins          ████▓░░░░░░░░░░░░░░░░░░░░   18.23 %
+Git Config    15 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.99 %
+Prisma        9 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.77 %
+PHP           8 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.59 %
+Markdown      7 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.50 %
+JSON          6 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.30 %
+```
+
 <!--END_SECTION:waka-->
 
 ### Language Distribution
