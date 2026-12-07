@@ -122,17 +122,17 @@ A web-based student election platform designed to support digital ballot managem
 <!--START_SECTION:waka-->
 
 ```txt
-From: 28 November 2026 - To: 05 December 2026
+From: 29 November 2026 - To: 06 December 2026
 
-Total Time: 8 hrs 27 mins
+Total Time: 8 hrs 31 mins
 
-TypeScript    4 hrs 9 mins          ████████████░░░░░░░░░░░░░   48.57 %
-CSS           1 hr 51 mins          █████▒░░░░░░░░░░░░░░░░░░░   21.62 %
-Bash          1 hr 33 mins          ████▓░░░░░░░░░░░░░░░░░░░░   18.23 %
-Git Config    15 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.99 %
-Prisma        9 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.77 %
-PHP           8 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.59 %
-Markdown      7 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.50 %
+TypeScript    4 hrs 12 mins         ████████████▒░░░░░░░░░░░░   48.91 %
+CSS           1 hr 51 mins          █████▒░░░░░░░░░░░░░░░░░░░   21.48 %
+Bash          1 hr 33 mins          ████▓░░░░░░░░░░░░░░░░░░░░   18.11 %
+Git Config    15 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.97 %
+Prisma        9 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.76 %
+PHP           8 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.58 %
+Markdown      7 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.49 %
 JSON          6 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.30 %
 ```
 
