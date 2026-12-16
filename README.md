@@ -122,13 +122,13 @@ A web-based student election platform designed to support digital ballot managem
 <!--START_SECTION:waka-->
 
 ```txt
-From: 07 December 2026 - To: 14 December 2026
+From: 08 December 2026 - To: 15 December 2026
 
-Total Time: 4 hrs 10 mins
+Total Time: 4 hrs 30 mins
 
-C#              2 hrs 42 mins         ████████████████▒░░░░░░░░   64.77 %
-Git Config      1 hr 23 mins          ████████▒░░░░░░░░░░░░░░░░   33.37 %
-JSON            4 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.85 %
+C#              3 hrs 2 mins          █████████████████░░░░░░░░   67.41 %
+Git Config      1 hr 23 mins          ███████▓░░░░░░░░░░░░░░░░░   30.87 %
+JSON            4 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.71 %
 Unity3D Asset   0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
 ```
 
