@@ -122,12 +122,11 @@ A web-based student election platform designed to support digital ballot managem
 <!--START_SECTION:waka-->
 
 ```txt
-From: 23 December 2026 - To: 30 December 2026
+From: 24 December 2026 - To: 31 December 2026
 
-Total Time: 1 hr 8 mins
+Total Time: 45 mins
 
-TypeScript   57 mins               █████████████████████░░░░   84.53 %
-CSS          10 mins               ████░░░░░░░░░░░░░░░░░░░░░   15.47 %
+TypeScript   45 mins               █████████████████████████   100.00 %
 ```
 
 <!--END_SECTION:waka-->
